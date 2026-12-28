@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ROOTED｜新手植物指南</title>
+	<link href="css/bootstrap-5.3.8.css" rel="stylesheet">
+	<link href="css/style.css" rel="stylesheet">
+
+  </head>
+  <body>
+  <div class="container-fluid">
+         
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+
+ <a class="navbar-brand d-flex align-items-center" href="index.html" style="margin-left: 20px;">
+    <img src="images/home/logo.png" width="40" height="40" alt="ROOTED Logo">
+    <span style="color: #DCEB72; font-size: 32px; font-weight: bold; margin-left: 8px;">ROOTED.</span>
+</a>
+
+  <button class="navbar-toggler" type="button"
+    data-bs-toggle="collapse"
+    data-bs-target="#navbarSupportedContent1"
+    aria-controls="navbarSupportedContent1"
+    aria-expanded="false"
+    aria-label="開啟導覽選單">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent1">
+
+    <ul class="navbar-nav me-auto">
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">首頁</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle"
+           href="#"
+           id="beginnerDropdown"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+          新手入門
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="beginnerDropdown">
+          <a class="dropdown-item" href="beginner.html">新手入門指南</a>
+          <a class="dropdown-item" href="choose.html">如何挑選植物</a>
+        </div>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="plantsDropdown" role="button"
+           data-bs-toggle="dropdown" aria-expanded="false">植物圖鑑</a>
+
+       <div class="dropdown-menu" aria-labelledby="plantsDropdown">
+    <a class="dropdown-item" href="easyplants.html">新手好養植物</a>
+    <a class="dropdown-item" href="lightplants.html">耐陰植物</a>
+    <a class="dropdown-item" href="desktopplants.html">桌面植物</a>
+    <a class="dropdown-item" href="friendlyplants.html">寵物友善植物</a>
+</div>
+      </li>
+
+    
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle"
+           href="#"
+           id="careDropdown"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+          照護教室
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="careDropdown">
+          <a class="dropdown-item" href="watering.html">澆水與濕度</a>
+          <a class="dropdown-item" href="light.html">光照與擺放</a>
+          <a class="dropdown-item" href="soil.html">土壤與盆器</a>
+          <a class="dropdown-item" href="fertilizing.html">施肥與修剪</a>
+          <a class="dropdown-item" href="faq.html">常見問題</a>
+        </div>
+      </li>
+
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle"
+           href="#"
+           id="sustainableDropdown"
+           role="button"
+           data-bs-toggle="dropdown"
+           aria-expanded="false">
+          永續綠生活
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="sustainableDropdown">
+          <a class="dropdown-item" href="propagation.html">植物繁殖與延續</a>
+          <a class="dropdown-item" href="reuse.html">日常養護與資源再利用</a>
+        </div>
+      </li>
+
+  
+      <li class="nav-item">
+        <a class="nav-link" href="about.html">關於ROOTED</a>
+      </li>
+
+    </ul>
+  </div>
+</nav>         
+<div id="carouselExampleIndicators1"
+     class="carousel slide"
+     data-bs-ride="carousel"
+     data-bs-interval="4000">
+    <div class="carousel-indicators">
+        <button type="button"
+                data-bs-target="#carouselExampleIndicators1"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="第一張"></button>
+
+        <button type="button"
+                data-bs-target="#carouselExampleIndicators1"
+                data-bs-slide-to="1"
+                aria-label="第二張"></button>
+        <button type="button"
+                data-bs-target="#carouselExampleIndicators1"
+                data-bs-slide-to="2"
+                aria-label="第三張"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active">
+
+            <img src="images/home/banner1.jpg"
+                 class="d-block w-100"
+                 alt="室內植物與綠色生活">
+
+            <div class="carousel-caption">
+                <h2>Find Your Plant.</h2>
+                <p>找到適合你的第一株植物</p>
+            </div>
+
+        </div>
+
+        <div class="carousel-item">
+
+            <img src="images/home/banner2.jpg"
+                 class="d-block w-100"
+                 alt="植物日常照護">
+
+            <div class="carousel-caption">
+                <h2>Grow With Care.</h2>
+                <p>從日常照護開始，陪伴植物成長</p>
+            </div>
+
+        </div>
+        <div class="carousel-item">
+
+            <img src="images/home/banner3.jpg"
+                 class="d-block w-100"
+                 alt="永續植栽生活">
+
+            <div class="carousel-caption">
+                <h2>Live a Little Greener.</h2>
+                <p>讓綠意成為生活的一部分</p>
+            </div>
+
+        </div>
+    </div>
+
+    <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleIndicators1"
+            data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"
+              aria-hidden="true"></span>
+
+        <span class="visually-hidden">上一張</span>
+    </button>
+    <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleIndicators1"
+            data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"
+              aria-hidden="true"></span>
+
+        <span class="visually-hidden">下一張</span>
+
+    </button>
+
+</div>
+
+
+<section class="container text-center py-5">
+
+    <p class="section-subtitle">
+        START SMALL. GROW GREEN.
+    </p>
+    <h1 class="section-title">讓綠意走進你的生活</h1>
+    <div class="title-line"></div>
+
+    <p class="intro-text"> 從一株植物開始，探索屬於自己的綠色生活方式。</p>
+    <p class="intro-text">無論你是第一次接觸植物，還是想讓生活多一點綠意，
+        ROOTED 都將陪伴你認識植物、學習照護，
+        並實踐永續的植栽生活。
+    </p>
+
+</section>
+<section class="beginner-section py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-12 col-md-6">
+
+                <img src="images/beginner/beginner-c.jpg"
+                     class="img-fluid beginner-image"
+                     alt="新手植物種植指南">
+            </div>
+            <div class="col-12 col-md-6">
+                <p class="section-subtitle">01 / BEGINNER'S GUIDE</p>
+                <h2 class="content-title">你的第一株植物 </h2>
+                <p class="content-text">想養植物，卻不知道該從哪裡開始？</p>
+                <p class="content-text">從認識生活環境、挑選適合的植物，到建立正確的照護習慣，讓植栽生活變得簡單而有趣。 </p>
+
+                <a href="beginner.html" class="btn rooted-btn">探索新手入門 &rarr;</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <p class="section-subtitle">02 / PLANT LIBRARY</p>
+        <h2 class="section-title">找到適合你的植物</h2>
+        <div class="title-line"></div>
+        <p class="intro-text"> 依照你的生活空間與需求，探索不同的植物類型。 </p>
+    </div>
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card plant-card h-100">
+                <img src="images/plants/pothos.jpg" alt="黃金葛"
+                     class="card-img-top">
+
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">新手好養植物</h5>
+                    <p class="card-text">從容易照顧的植物開始，建立種植信心。 </p>
+                    <a href="easyplants.html"
+                       class="btn rooted-btn mt-auto">探索植物 &rarr;</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card plant-card h-100">
+                <img src="images/plants/castiron.jpg"
+                     class="card-img-top" alt="蜘蛛抱蛋">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">耐陰植物</h5>
+                    <p class="card-text">為光線較少的生活空間增添自然綠意。</p>
+                    <a href="lightplants.html"
+                       class="btn rooted-btn mt-auto">
+                        探索植物 &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card plant-card h-100">
+                <img src="images/plants/haworthia.jpg"
+                     class="card-img-top" alt="十二之卷">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">桌面植物</h5>
+                    <p class="card-text">為書桌與工作空間增添一點自然氣息。</p>
+                    <a href="desktopplants.html" class="btn rooted-btn mt-auto"> 探索植物 &rarr;</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="card plant-card h-100">
+                <img src="images/plants/spider.jpg"
+                     class="card-img-top" alt="吊蘭">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title">寵物友善植物</h5>
+                    <p class="card-text">兼顧毛孩安全，打造友善的綠色空間。</p>
+                    <a href="friendlyplants.html" class="btn rooted-btn mt-auto">探索植物 &rarr; 
+					</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="beginner-section py-5">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-12 col-md-6">
+                <p class="section-subtitle">03 / PLANT CARE </p>
+                <h2 class="content-title">陪伴植物慢慢成長</h2>
+                <p class="content-text">植物的照護並不困難，只要了解它們的需求，就能找到適合的照護方式。
+                從澆水、光照、土壤到施肥，一步一步建立你的植物照護知識。</p>
+                <a href="watering.html" class="btn rooted-btn">探索照護教室 &rarr;</a>
+            </div>
+            <div class="col-12 col-md-6">
+                <img src="images/care/ca.jpg"
+                     class="img-fluid beginner-image"
+                     alt="植物日常照護"> </div>
+        </div>
+    </div>
+</section>
+<section class="container py-5">
+    <div class="row align-items-center g-5">
+        <div class="col-12 col-md-6">
+            <img src="images/sustainable/sa.jpg" class="img-fluid beginner-image" alt="永續植栽生活">
+        </div>
+
+        <div class="col-12 col-md-6">
+            <p class="section-subtitle"> 04 / SUSTAINABLE LIVING </p>
+            <h2 class="content-title">讓綠意持續生長</h2>
+            <p class="content-text">種植不只是照顧植物，也是一種生活態度。透過植物繁殖、舊容器再利用與節約資源，讓每一株植物都成為永續生活的起點。</p>
+            <a href="propagation.html" class="btn rooted-btn">探索永續生活 &rarr;</a>
+        </div>
+    </div>
+</section>
+<section class="beginner-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <p class="section-subtitle">05 / FAQ</p>
+            <h2 class="section-title">植物新手常見問題</h2>
+            <div class="title-line"></div>
+        </div>
+        <div class="accordion" id="accordion1">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq1" aria-expanded="true"
+                            aria-controls="faq1">植物需要每天澆水嗎？</button>
+                </h2>
+                <div id="faq1"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#accordion1">
+                    <div class="accordion-body">
+                        不一定。應依照植物種類、土壤乾濕程度及季節決定澆水時機。
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq2"
+                            aria-expanded="false"
+                            aria-controls="faq2">室內光線不足也可以養植物嗎？</button>
+                </h2>
+                <div id="faq2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordion1">
+                    <div class="accordion-body">
+                        可以選擇耐陰植物，例如蜘蛛抱蛋或粗肋草，但耐陰不代表完全不需要光線。
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq3"
+                            aria-expanded="false"
+                            aria-controls="faq3">為什麼植物的葉子會變黃？</button></h2>
+                <div id="faq3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordion1">
+                    <div class="accordion-body">可能是澆水過多、缺水、光照不足、根部問題或自然老化造成的。 </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faq4"
+                            aria-expanded="false"
+                            aria-controls="faq4">家中有寵物，該如何挑選植物？</button>
+                </h2>
+                <div id="faq4"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordion1">
+                    <div class="accordion-body">優先選擇對貓狗無毒的植物，例如吊蘭、袖珍椰子與圓葉椒草，並避免讓寵物大量啃食。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+		    <footer> 
+		      <p class="text-center">台體大運傳系    網站設計課程
+剛好八個字工作室　版權所有</p>
+		      <p class="text-center">轉載宣告
+		        
+		        聯絡方式  E-mail：41209052@gm.ntus.edu.tw</p>
+            </footer>
+		  </div>
+  <script src="js/popper-2.11.8.min.js"></script> 
+  <script src="js/bootstrap-5.3.8.js"></script>
+  </body>
+</html>
